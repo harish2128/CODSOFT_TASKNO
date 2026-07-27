@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Premium Calculator</title>
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-container">
+        <!-- Background decorative blur circles for glassmorphism layout -->
+        <div class="bg-circle bg-circle-1"></div>
+        <div class="bg-circle bg-circle-2"></div>
+        
+        <section class="calculator-card" aria-label="Calculator">
+            <!-- Glassmorphic Display -->
+            <header class="calculator-display">
+                <!-- Shows current equation/history -->
+                <div class="display-history" id="display-history" aria-live="polite"></div>
+                <!-- Shows active input/result -->
+                <div class="display-input" id="display-input" aria-live="polite">0</div>
+            </header>
+
+            <!-- Buttons Grid -->
+            <div class="calculator-buttons">
+                <!-- Row 1 -->
+                <button type="button" class="btn btn-action btn-double" data-action="clear" id="btn-clear">AC</button>
+                <button type="button" class="btn btn-action" data-value="%" id="btn-percent">%</button>
+                <button type="button" class="btn btn-operator" data-value="/" id="btn-divide">÷</button>
+
+                <!-- Row 2 -->
+                <button type="button" class="btn btn-number" data-value="7" id="btn-7">7</button>
+                <button type="button" class="btn btn-number" data-value="8" id="btn-8">8</button>
+                <button type="button" class="btn btn-number" data-value="9" id="btn-9">9</button>
+                <button type="button" class="btn btn-operator" data-value="*" id="btn-multiply">×</button>
+
+                <!-- Row 3 -->
+                <button type="button" class="btn btn-number" data-value="4" id="btn-4">4</button>
+                <button type="button" class="btn btn-number" data-value="5" id="btn-5">5</button>
+                <button type="button" class="btn btn-number" data-value="6" id="btn-6">6</button>
+                <button type="button" class="btn btn-operator" data-value="-" id="btn-subtract">−</button>
+
+                <!-- Row 4 -->
+                <button type="button" class="btn btn-number" data-value="1" id="btn-1">1</button>
+                <button type="button" class="btn btn-number" data-value="2" id="btn-2">2</button>
+                <button type="button" class="btn btn-number" data-value="3" id="btn-3">3</button>
+                <button type="button" class="btn btn-operator" data-value="+" id="btn-add">+</button>
+
+                <!-- Row 5 -->
+                <button type="button" class="btn btn-number btn-double" data-value="0" id="btn-0">0</button>
+                <button type="button" class="btn btn-number" data-value="." id="btn-decimal">.</button>
+                <button type="button" class="btn btn-equals" data-action="calculate" id="btn-equals">=</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>

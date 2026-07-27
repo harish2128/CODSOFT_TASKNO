@@ -1,0 +1,306 @@
+/* Style Configuration with CSS Variables */
+:root {
+    --bg-dark: #070913;
+    --calc-bg-start: #1a2e5c;
+    --calc-bg-end: #0f1c3f;
+    --display-bg: rgba(255, 255, 255, 0.08);
+    --display-border: rgba(255, 255, 255, 0.15);
+    
+    /* Button Colors */
+    --btn-num-bg: rgba(255, 255, 255, 0.07);
+    --btn-num-hover: rgba(255, 255, 255, 0.15);
+    --btn-num-active: rgba(255, 255, 255, 0.04);
+    --btn-num-text: #ffffff;
+    
+    --btn-op-bg: linear-gradient(135deg, #2b6cb0, #3182ce);
+    --btn-op-hover: linear-gradient(135deg, #3182ce, #4299e1);
+    --btn-op-active: linear-gradient(135deg, #2c5282, #2b6cb0);
+    --btn-op-text: #ffffff;
+    
+    --btn-act-bg: rgba(255, 255, 255, 0.15);
+    --btn-act-hover: rgba(255, 255, 255, 0.25);
+    --btn-act-active: rgba(255, 255, 255, 0.1);
+    --btn-act-text: #e2e8f0;
+    
+    --btn-eq-bg: linear-gradient(135deg, #ed8936, #dd6b20);
+    --btn-eq-hover: linear-gradient(135deg, #f6ad55, #ed8936);
+    --btn-eq-active: linear-gradient(135deg, #c05621, #dd6b20);
+    --btn-eq-text: #ffffff;
+
+    --font-primary: 'Poppins', sans-serif;
+    --shadow-main: 0 20px 40px rgba(0, 0, 0, 0.6);
+    --shadow-btn: 0 4px 6px rgba(0, 0, 0, 0.15);
+    --shadow-inset: inset 0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+/* Reset and Core Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-primary);
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+body {
+    background-color: var(--bg-dark);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Background Blur Decorations */
+.bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 1;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.bg-circle-1 {
+    width: 300px;
+    height: 300px;
+    background: #3182ce;
+    top: 15%;
+    left: 20%;
+}
+
+.bg-circle-2 {
+    width: 350px;
+    height: 350px;
+    background: #805ad5;
+    bottom: 15%;
+    right: 20%;
+}
+
+/* Calculator Wrapper */
+.calculator-container {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+/* Calculator Card Body */
+.calculator-card {
+    background: linear-gradient(145deg, var(--calc-bg-start), var(--calc-bg-end));
+    width: 100%;
+    border-radius: 30px;
+    padding: 24px;
+    box-shadow: var(--shadow-main), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle gloss highlight on calculator body */
+.calculator-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.03), transparent);
+    pointer-events: none;
+}
+
+/* Glassmorphism Display */
+.calculator-display {
+    background: var(--display-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--display-border);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    min-height: 120px;
+    box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.25), 0 4px 12px rgba(0, 0, 0, 0.1);
+    word-break: break-all;
+    word-wrap: break-word;
+    overflow-y: auto;
+    max-height: 160px;
+}
+
+/* History Expression */
+.display-history {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.5);
+    min-height: 1.5rem;
+    margin-bottom: 4px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    text-align: right;
+    transition: opacity 0.2s ease;
+}
+
+/* Main Display Value */
+.display-input {
+    font-size: 2.3rem;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    text-align: right;
+    width: 100%;
+    transition: font-size 0.15s ease;
+}
+
+/* Button Layout Grid */
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+/* Base Button Styles */
+.btn {
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    font-size: 1.35rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow-btn);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Double column buttons (AC and 0) */
+.btn-double {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    border-radius: 50px;
+    height: 100%;
+}
+
+/* Overlay for click ripple/active effect */
+.btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+    transition: transform 0.3s, opacity 0.3s;
+    pointer-events: none;
+}
+
+/* Button hover state */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.15);
+}
+
+/* Button active state (click) */
+.btn:active, .btn.keyboard-active {
+    transform: translateY(1px) scale(0.96);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active::after, .btn.keyboard-active::after {
+    transform: translate(-50%, -50%) scale(2);
+    opacity: 1;
+    transition: 0s;
+}
+
+/* Number Buttons Styling */
+.btn-number {
+    background: var(--btn-num-bg);
+    color: var(--btn-num-text);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    box-shadow: var(--shadow-btn), var(--shadow-inset);
+}
+
+.btn-number:active, .btn-number.keyboard-active {
+    background-color: var(--btn-num-active);
+}
+
+/* Operator Buttons Styling */
+.btn-operator {
+    background: var(--btn-op-bg);
+    color: var(--btn-op-text);
+}
+
+/* Action Buttons (AC, %) Styling */
+.btn-action {
+    background: var(--btn-act-bg);
+    color: var(--btn-act-text);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.btn-action:active, .btn-action.keyboard-active {
+    background-color: var(--btn-act-active);
+}
+
+/* Equals Button Styling */
+.btn-equals {
+    background: var(--btn-eq-bg);
+    color: var(--btn-eq-text);
+    border-radius: 50px;
+}
+
+/* Custom Scrollbar for Display */
+.calculator-display::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+.calculator-display::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 400px) {
+    .calculator-container {
+        padding: 10px;
+    }
+    
+    .calculator-card {
+        padding: 18px;
+        gap: 16px;
+        border-radius: 24px;
+    }
+    
+    .calculator-display {
+        min-height: 100px;
+        padding: 16px;
+    }
+    
+    .display-input {
+        font-size: 2rem;
+    }
+    
+    .calculator-buttons {
+        gap: 10px;
+    }
+    
+    .btn {
+        font-size: 1.2rem;
+    }
+}
