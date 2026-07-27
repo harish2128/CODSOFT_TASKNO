@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Modern Calculator Web Application
 
 A visually stunning, high-fidelity, responsive Calculator Web Application built using semantic HTML5, modern CSS3 variables/grid, and modular Vanilla JavaScript.
@@ -44,3 +45,6 @@ To run this application:
 1. Open the folder `calculator/` on your computer.
 2. Double-click the `index.html` file to launch it directly in your web browser.
 3. Or run it using a local developer server (such as Live Server in VS Code, or python `python -m http.server`).
+=======
+# calculator
+>>>>>>> 676ac258d6775659755789768fbb3b5714e3e8f0
