@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<<<<<<< HEAD
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modern Premium Calculator</title>
@@ -61,5 +62,711 @@
 
     <!-- Script file -->
     <script src="script.js"></script>
+=======
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroJob | Find Your Dream Career</title>
+  <meta name="description" content="AeroJob - A premium, modern job board landing page with responsive glassmorphism UI to connect professionals with dream careers.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Mesh Overlay -->
+  <div class="bg-mesh-center"></div>
+
+  <!-- Transparent Glassmorphism Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="logo">
+        <div class="logo-icon">A</div>
+        Aero<span>Job</span>
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="#jobs-section" class="nav-link">Jobs</a></li>
+          <li><a href="#categories-section" class="nav-link">Companies</a></li>
+          <li><a href="#process-section" class="nav-link">About</a></li>
+          <li><a href="#footer" class="nav-link">Contact</a></li>
+          <!-- Mobile Specific Actions Inside Drawer -->
+          <li class="nav-actions-mobile" style="display: none;">
+            <button class="btn btn-glass" onclick="openModal('login-modal')">Login</button>
+            <button class="btn btn-primary" onclick="openModal('register-modal')">Sign Up</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- CTA Action Buttons -->
+      <div class="nav-actions">
+        <button class="btn btn-text" onclick="openModal('login-modal')">Login</button>
+        <button class="btn btn-glass" onclick="openModal('register-modal')">Sign Up</button>
+      </div>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <!-- Hero Text Column -->
+      <div class="hero-content">
+        <div class="badge-glowing">
+          <span class="dot"></span>
+          Over 12,000+ active careers waiting
+        </div>
+        <h1>Find Your <span class="text-gradient">Dream Career</span></h1>
+        <p class="hero-subtitle">
+          Discover premium opportunities with high-paying companies. Apply seamlessly with our verified network of top tier recruiters worldwide. Expand your potential today.
+        </p>
+        <div class="hero-actions">
+          <a href="#jobs-section" class="btn btn-primary">
+            Explore Jobs <i data-lucide="arrow-right"></i>
+          </a>
+          <button class="btn btn-secondary" onclick="openModal('resume-modal')">
+            Post a Resume <i data-lucide="file-text"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Visual Column -->
+      <div class="hero-visual">
+        <div class="illustration-wrapper">
+          <img src="assets/hero_illustration.png" alt="Professionals discussing career opportunities" class="illustration-img">
+        </div>
+        
+        <!-- Floating Glassmorphism Cards -->
+        <div class="floating-card card-1">
+          <div class="floating-icon cyan">
+            <i data-lucide="check-circle"></i>
+          </div>
+          <div class="floating-info">
+            <span class="label">Matching Rate</span>
+            <span class="val">98% Match</span>
+          </div>
+        </div>
+
+        <div class="floating-card card-2">
+          <div class="floating-icon orange">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <div class="floating-info">
+            <span class="label">Salary Growth</span>
+            <span class="val">+24% Avg</span>
+          </div>
+        </div>
+
+        <div class="floating-card card-3">
+          <div class="floating-icon green">
+            <i data-lucide="users"></i>
+          </div>
+          <div class="floating-info">
+            <span class="label">Active Talents</span>
+            <span class="val">12.8k Hired</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Job Search Panel -->
+  <section class="search-panel-section">
+    <div class="container">
+      <div class="search-panel">
+        <form id="search-form" class="search-grid">
+          <!-- Job Title Field -->
+          <div class="search-field">
+            <i data-lucide="search"></i>
+            <input type="text" id="search-title" placeholder="Job Title or Keywords (eg. Designer)" autocomplete="off">
+          </div>
+          
+          <!-- Location Field -->
+          <div class="search-field">
+            <i data-lucide="map-pin"></i>
+            <input type="text" id="search-location" placeholder="Location (eg. Remote, London)" autocomplete="off">
+          </div>
+          
+          <!-- Category Field -->
+          <div class="search-field">
+            <i data-lucide="briefcase"></i>
+            <select id="search-category">
+              <option value="">All Categories</option>
+              <option value="Technology">Technology</option>
+              <option value="Design">Design & Creative</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Finance">Finance & Accounting</option>
+            </select>
+          </div>
+          
+          <!-- Glowing Search Button -->
+          <button type="submit" class="btn btn-search-glow">
+            Search Jobs <i data-lucide="search"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card cyan">
+        <div class="stat-num" data-val="12000">0</div>
+        <div class="stat-label">Jobs Listed</div>
+      </div>
+      <div class="stat-card orange">
+        <div class="stat-num" data-val="450">0</div>
+        <div class="stat-label">Top Companies</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-num" data-val="98">0</div>
+        <div class="stat-label">Match Accuracy</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-num" data-val="15000">0</div>
+        <div class="stat-label">Happy Talents</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories Section -->
+  <section class="categories-section" id="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub">Browse Industries</span>
+        <h2>Explore Popular Categories</h2>
+        <p>Find jobs in your area of expertise. We offer thousands of job options across high-growth industries.</p>
+      </div>
+      
+      <div class="categories-grid">
+        <!-- Tech -->
+        <a href="#jobs-section" class="category-card" onclick="filterByCategory('Technology')">
+          <div class="category-icon">
+            <i data-lucide="code-2"></i>
+          </div>
+          <div class="category-info">
+            <h3>Technology</h3>
+            <span>1,250+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- Design -->
+        <a href="#jobs-section" class="category-card" onclick="filterByCategory('Design')">
+          <div class="category-icon">
+            <i data-lucide="palette"></i>
+          </div>
+          <div class="category-info">
+            <h3>Design & Creative</h3>
+            <span>840+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- Marketing -->
+        <a href="#jobs-section" class="category-card" onclick="filterByCategory('Marketing')">
+          <div class="category-icon">
+            <i data-lucide="megaphone"></i>
+          </div>
+          <div class="category-info">
+            <h3>Marketing</h3>
+            <span>620+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- Finance -->
+        <a href="#jobs-section" class="category-card" onclick="filterByCategory('Finance')">
+          <div class="category-icon">
+            <i data-lucide="coins"></i>
+          </div>
+          <div class="category-info">
+            <h3>Finance & Accounting</h3>
+            <span>450+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- PM -->
+        <a href="#jobs-section" class="category-card">
+          <div class="category-icon">
+            <i data-lucide="layers"></i>
+          </div>
+          <div class="category-info">
+            <h3>Project Management</h3>
+            <span>310+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- Support -->
+        <a href="#jobs-section" class="category-card">
+          <div class="category-icon">
+            <i data-lucide="headset"></i>
+          </div>
+          <div class="category-info">
+            <h3>Customer Support</h3>
+            <span>280+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- HR -->
+        <a href="#jobs-section" class="category-card">
+          <div class="category-icon">
+            <i data-lucide="users-2"></i>
+          </div>
+          <div class="category-info">
+            <h3>Human Resources</h3>
+            <span>150+ Jobs</span>
+          </div>
+        </a>
+
+        <!-- Sales -->
+        <a href="#jobs-section" class="category-card">
+          <div class="category-icon">
+            <i data-lucide="badge-dollar-sign"></i>
+          </div>
+          <div class="category-info">
+            <h3>Sales & Operations</h3>
+            <span>410+ Jobs</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Job Listings Section -->
+  <section class="jobs-section" id="jobs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub">Latest Openings</span>
+        <h2>Featured Job Listings</h2>
+        <p>Explore opportunities matching your experience and career goals. Filter by fields to start your search.</p>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All Fields</button>
+        <button class="filter-btn" data-filter="Technology">Technology</button>
+        <button class="filter-btn" data-filter="Design">Design</button>
+        <button class="filter-btn" data-filter="Marketing">Marketing</button>
+        <button class="filter-btn" data-filter="Finance">Finance</button>
+      </div>
+
+      <!-- Jobs Grid -->
+      <div class="jobs-grid" id="jobs-grid">
+        <!-- Job Card 1 -->
+        <div class="job-card" data-category="Design">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #EC4899, #7C3AED);">S</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>Senior Product Designer</h3>
+                <span class="job-tag full-time">Full Time</span>
+                <span class="job-tag remote">Remote</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Stripe</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> Remote / California</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 2 hours ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$130,000 - $160,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('Senior Product Designer', 'Stripe')">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div class="job-card" data-category="Technology">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #1E293B, #0F172A);">V</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>Lead Software Engineer</h3>
+                <span class="job-tag full-time">Full Time</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Vercel</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> New York, NY</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 1 day ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$160,000 - $210,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('Lead Software Engineer', 'Vercel')">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div class="job-card" data-category="Marketing">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #F97316, #EF4444);">F</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>Growth Marketing Manager</h3>
+                <span class="job-tag remote">Remote</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Figma</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> Remote / SF</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 2 days ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$95,000 - $120,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('Growth Marketing Manager', 'Figma')">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 4 -->
+        <div class="job-card" data-category="Finance">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #EAB308, #CA8A04);">G</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>Quantitative Financial Analyst</h3>
+                <span class="job-tag full-time">Full Time</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Goldman</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> London, UK</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 3 days ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$180,000 - $240,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('Quantitative Analyst', 'Goldman')">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 5 -->
+        <div class="job-card" data-category="Technology">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #EF4444, #F43F5E);">A</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>Senior DevOps Architect</h3>
+                <span class="job-tag full-time">Full Time</span>
+                <span class="job-tag remote">Remote</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Airbnb</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> Remote / SF</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 4 days ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$150,000 - $190,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('Senior DevOps Architect', 'Airbnb')">Apply Now</button>
+          </div>
+        </div>
+
+        <!-- Job Card 6 -->
+        <div class="job-card" data-category="Design">
+          <div class="job-main-info">
+            <div class="company-logo-css" style="background: linear-gradient(135deg, #4F46E5, #3B82F6);">S</div>
+            <div class="job-details">
+              <div class="job-title-row">
+                <h3>UI/UX Intern</h3>
+                <span class="job-tag part-time">Part Time</span>
+              </div>
+              <div class="job-meta-row">
+                <div class="job-meta-item"><i data-lucide="building"></i> Slack</div>
+                <div class="job-meta-item"><i data-lucide="map-pin"></i> San Francisco, CA</div>
+                <div class="job-meta-item"><i data-lucide="calendar"></i> 5 days ago</div>
+              </div>
+            </div>
+          </div>
+          <div class="job-side-info">
+            <div class="job-salary">$40,000 - $60,000 <span>/ yr</span></div>
+            <button class="btn btn-primary" onclick="triggerApply('UI/UX Intern', 'Slack')">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section (How It Works) -->
+  <section class="process-section" id="process-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub">Simplified Workflow</span>
+        <h2>How It Works</h2>
+        <p>Three simple steps to transition into your professional career seamlessly.</p>
+      </div>
+
+      <div class="process-grid">
+        <!-- Step 1 -->
+        <div class="process-card">
+          <div class="process-step">1</div>
+          <h3 style="margin-top: 1rem;">Create Account</h3>
+          <p>Register as a candidate or employer. Customize your profile settings and professional requirements.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-card">
+          <div class="process-step">2</div>
+          <h3 style="margin-top: 1rem;">Upload Resume</h3>
+          <p>Attach your CV or portfolio link. Our AI matching model will align your skills with active positions.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-card">
+          <div class="process-step">3</div>
+          <h3 style="margin-top: 1rem;">Apply Instantly</h3>
+          <p>One-click apply to dream companies and track your application status dynamically on your dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub">Success Stories</span>
+        <h2>What Our Talents Say</h2>
+        <p>Read about their successful matching experience and dynamic career transitions.</p>
+      </div>
+
+      <div class="carousel-container">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=256&auto=format&fit=crop" alt="Sarah Connor" class="testimonial-avatar">
+            <p class="testimonial-quote">AeroJob has completely transformed my job hunt experience. I uploaded my resume, and within three days, Stripe reached out to me for an interview. The matching accuracy is top notch!</p>
+            <div class="testimonial-author">
+              <h4>Sarah Jenkins</h4>
+              <p>Senior Designer at Stripe</p>
+            </div>
+          </div>
+          
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=256&auto=format&fit=crop" alt="David Miller" class="testimonial-avatar">
+            <p class="testimonial-quote">The glassmorphic dashboard interface and swift filters are outstanding. I easily found high-growth engineering roles matching my exact node profile. Placed at Vercel in 2 weeks!</p>
+            <div class="testimonial-author">
+              <h4>David Miller</h4>
+              <p>Lead Engineer at Vercel</p>
+            </div>
+          </div>
+          
+          <!-- Slide 3 -->
+          <div class="testimonial-card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=256&auto=format&fit=crop" alt="Elena Rostova" class="testimonial-avatar">
+            <p class="testimonial-quote">As an international marketer, navigating remote opportunities can be complex. AeroJob curated remote positions that actually support global talent. I am incredibly happy!</p>
+            <div class="testimonial-author">
+              <h4>Elena Rostova</h4>
+              <p>Growth Lead at Figma</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="carousel-controls">
+          <button class="carousel-dot active" onclick="gotoSlide(0)"></button>
+          <button class="carousel-dot" onclick="gotoSlide(1)"></button>
+          <button class="carousel-dot" onclick="gotoSlide(2)"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="cta-banner-section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to take the next step?</h2>
+        <p>Upload your professional resume today and let verified global recruitment teams discover your potential directly.</p>
+        <button class="btn btn-secondary" onclick="openModal('resume-modal')">
+          Upload Resume Now <i data-lucide="upload-cloud"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1 -->
+        <div class="footer-col">
+          <a href="#" class="footer-logo">
+            <div class="logo-icon">A</div>
+            Aero<span>Job</span>
+          </a>
+          <p class="footer-desc">A premium job board offering clean glassmorphic tools to connect verified global talents with premium design, technology, and marketing careers.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i data-lucide="twitter"></i></a>
+            <a href="#" class="social-btn"><i data-lucide="linkedin"></i></a>
+            <a href="#" class="social-btn"><i data-lucide="github"></i></a>
+            <a href="#" class="social-btn"><i data-lucide="facebook"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div class="footer-col">
+          <h3>For Candidates</h3>
+          <ul class="footer-links">
+            <li><a href="#jobs-section">Browse Jobs</a></li>
+            <li><a href="#categories-section">Categories</a></li>
+            <li><a href="#process-section">How it Works</a></li>
+            <li><a href="#" onclick="openModal('resume-modal')">Resume Builder</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div class="footer-col">
+          <h3>For Employers</h3>
+          <ul class="footer-links">
+            <li><a href="#">Post a Job</a></li>
+            <li><a href="#">Browse Talents</a></li>
+            <li><a href="#">Enterprise Solutions</a></li>
+            <li><a href="#">Pricing Plans</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="footer-desc">Subscribe to stay updated with monthly job market trends and new career opportunities.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="newsletter-input-group">
+              <input type="email" placeholder="Your Email Address" required>
+              <button type="submit" class="newsletter-btn">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom border legal links -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 AeroJob Inc. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS CONTAINER -->
+  
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="login-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('login-modal')"><i data-lucide="x"></i></button>
+      <div class="modal-header">
+        <h3>Welcome Back</h3>
+        <p>Login to manage your application history</p>
+      </div>
+      <form class="modal-form" id="login-form">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" placeholder="name@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Login</button>
+        <p style="font-size: 0.85rem; text-align: center; color: var(--text-slate-muted);">
+          Don't have an account? <a href="#" style="color: var(--primary-color); text-decoration: none;" onclick="switchModal('login-modal', 'register-modal')">Sign up</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal-overlay" id="register-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('register-modal')"><i data-lucide="x"></i></button>
+      <div class="modal-header">
+        <h3>Create Account</h3>
+        <p>Join AeroJob today as a Candidate or Employer</p>
+      </div>
+      <form class="modal-form" id="register-form">
+        <div class="form-group">
+          <label for="register-name">Full Name</label>
+          <input type="text" id="register-name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="register-email">Email Address</label>
+          <input type="email" id="register-email" placeholder="name@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="register-role">I am a...</label>
+          <select id="register-role" required>
+            <option value="candidate">Job Seeker (Candidate)</option>
+            <option value="employer">Recruiter (Employer)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="register-password">Password</label>
+          <input type="password" id="register-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Get Started</button>
+        <p style="font-size: 0.85rem; text-align: center; color: var(--text-slate-muted);">
+          Already have an account? <a href="#" style="color: var(--primary-color); text-decoration: none;" onclick="switchModal('register-modal', 'login-modal')">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Post a Resume Modal -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('resume-modal')"><i data-lucide="x"></i></button>
+      <div class="modal-header">
+        <h3>Post a Resume</h3>
+        <p>Let top global recruitment teams match your skillsets directly</p>
+      </div>
+      <form class="modal-form" id="resume-form">
+        <div class="form-group">
+          <label for="resume-name">Full Name</label>
+          <input type="text" id="resume-name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="resume-category">Desired Category</label>
+          <select id="resume-category" required>
+            <option value="Technology">Technology</option>
+            <option value="Design">Design & Creative</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Finance">Finance & Accounting</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Upload CV (PDF, DOCX)</label>
+          <div class="file-upload-wrapper" onclick="document.getElementById('file-upload-cv').click()">
+            <i data-lucide="upload-cloud"></i>
+            <p id="file-upload-label">Drag & Drop CV or Click to Browse</p>
+            <span>Supports PDF, DOCX up to 5MB</span>
+            <input type="file" id="file-upload-cv" class="file-upload-input" accept=".pdf,.doc,.docx" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 1rem;">Post Resume Now</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dynamic Toast Notification system -->
+  <div class="toast" id="toast-message">
+    <span id="toast-icon"></span>
+    <p id="toast-text">Success message will appear here.</p>
+  </div>
+
+  <!-- Lucide Icons Library & Javascript Logic -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+  <script src="app.js"></script>
+>>>>>>> a666b3c2b63a46da7cde2079cb012c310ff8ca6c
 </body>
 </html>
