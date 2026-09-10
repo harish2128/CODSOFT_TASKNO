@@ -1,139 +1,182 @@
-﻿# 🌐 Business Landing Page
+# 💻 CODSOFT Web Development Internship Projects
 
-A modern, responsive business landing page developed as part of the **CODSOFT Web Development Internship**. The website is designed to showcase a professional business with an attractive user interface, smooth navigation, and responsive design across all devices.
+This repository contains the web development projects completed during my **CODSOFT Web Development Internship**.
 
-The project focuses on clean UI/UX, semantic HTML structure, and modern CSS styling while following best practices for frontend web development.
+During the internship, I completed three frontend development tasks using **HTML5, CSS3, and JavaScript**. These projects helped me strengthen my understanding of responsive web design, JavaScript logic, DOM manipulation, user interface design, and practical frontend development.
 
----
+## 📌 Completed Tasks
 
-## 🚀 Key Features
+### 🌐 Task 1 — Business Landing Page
 
-- **Responsive Navigation Bar:** Mobile-friendly navigation with a collapsible hamburger menu.
-- **Hero Section:** Eye-catching landing section with headline, description, and call-to-action buttons.
-- **About Section:** Brief introduction about the business and its services.
-- **Services Section:** Displays the company's core services with attractive cards.
-- **Features Section:** Highlights business advantages and unique selling points.
-- **Contact Section:** Simple contact form for customer inquiries.
-- **Smooth Scrolling:** Easy navigation between website sections.
-- **Modern UI Design:** Professional layout using gradients, icons, and animations.
-- **Fully Responsive:** Optimized for desktop, tablet, and mobile devices.
+A modern and responsive business landing page designed to showcase a professional company and its services.
 
----
+#### Features
 
-## 🛠️ Tech Stack
+* Responsive navigation bar
+* Hero section
+* About section
+* Services section
+* Feature highlights
+* Contact section
+* Smooth scrolling
+* Mobile hamburger menu
+* Hover effects and transitions
+* Responsive design for desktop, tablet, and mobile
 
-**Frontend:** HTML5, CSS3, JavaScript (ES6)
+#### Technologies
 
-**Icons:** Font Awesome
-
-**Fonts:** Google Fonts
-
-**Version Control:** Git & GitHub
-
-**Development Tool:** Visual Studio Code
-
----
-
-## 🏗️ Project Structure
-
-The project follows a clean and organized frontend structure.
-
-```
-Business-Landing-Page/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── images/
-│   └── (project images)
-└── README.md
-```
+* HTML5
+* CSS3
+* JavaScript
+* Font Awesome
+* Google Fonts
 
 ---
 
-## ✨ Features Implemented
+### 🧮 Task 2 — Calculator
 
-- Semantic HTML5 Structure
-- Responsive Layout
-- Flexbox & CSS Grid
-- Sticky Navigation Bar
-- Mobile Hamburger Menu
-- Hover Effects & Transitions
-- Business Service Cards
-- Contact Form UI
-- Clean Typography
-- Cross-Browser Compatibility
+A simple and interactive calculator application developed using HTML, CSS, and JavaScript.
 
----
+The calculator allows users to perform common arithmetic operations through a clean and easy-to-use interface.
 
-## ⚙️ Local Development Setup
+#### Features
 
-Clone the repository:
+* Addition
+* Subtraction
+* Multiplication
+* Division
+* Clear/reset functionality
+* Interactive calculator buttons
+* Responsive layout
+* JavaScript-based calculation logic
 
-```bash
-git clone https://github.com/harish2128/CODSOFT_TASKNO.git
-```
+#### Technologies
 
-Navigate to the project folder:
-
-```bash
-cd CODSOFT_TASKNO
-```
-
-Open the project:
-
-Simply open **index.html** in your preferred browser
-
-or use **VS Code Live Server** for automatic reloading.
+* HTML5
+* CSS3
+* JavaScript
 
 ---
 
-## 📁 Folder Structure
+### 💼 Task 3 — Job Board
 
-```
+A frontend job board application designed to display job opportunities and provide users with an easy way to explore available job listings.
+
+The project focuses on creating a structured and user-friendly job portal interface.
+
+#### Features
+
+* Job listing cards
+* Job information display
+* Job role details
+* Company information
+* Responsive interface
+* User-friendly layout
+* Navigation between job-related sections
+
+#### Technologies
+
+* HTML5
+* CSS3
+* JavaScript
+
+## 🛠️ Overall Technology Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+
+### Design & Resources
+
+* CSS Flexbox
+* CSS Grid
+* Font Awesome
+* Google Fonts
+
+### Development Tools
+
+* Visual Studio Code
+* Git
+* GitHub
+
+## 📂 Repository Structure
+
+The repository contains separate files or folders for each internship task.
+
+```text
 CODSOFT_TASKNO/
 │
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── images/
-├── assets/
+├── Task-1-Landing-Page/
+│
+├── Task-2-Calculator/
+│
+├── Task-3-Job-Board/
+│
 └── README.md
 ```
 
----
+> The exact file or branch structure may vary based on how the internship tasks are stored in the repository.
 
-## 🎯 Learning Outcomes
+## 🎯 Internship Objective
 
-During this project, I gained hands-on experience with:
+The main objective of the CODSOFT Web Development Internship was to gain practical frontend development experience by building real-world web projects.
 
-- Responsive Web Design
-- HTML5 Semantic Elements
-- CSS Flexbox & Grid
-- JavaScript DOM Manipulation
-- Mobile Navigation Menu
-- UI/UX Design Principles
-- Git & GitHub Workflow
-- Frontend Project Organization
+Through these tasks, I practiced creating website layouts, implementing responsive interfaces, handling user interactions with JavaScript, and managing project code using Git and GitHub.
 
----
+## 📚 Learning Outcomes
 
-## 📸 Screenshots
+During these projects, I gained hands-on experience with:
 
-Add screenshots of your landing page here.
+* HTML5 semantic elements
+* CSS styling
+* CSS Flexbox
+* CSS Grid
+* Responsive web design
+* JavaScript fundamentals
+* JavaScript DOM manipulation
+* Event handling
+* Basic application logic
+* UI/UX design principles
+* Frontend project organization
+* Git and GitHub workflow
 
----
+## 🚀 Projects Completed
 
-## 🤝 Internship
+| Task   | Project               | Main Skills                                        |
+| ------ | --------------------- | -------------------------------------------------- |
+| Task 1 | Business Landing Page | HTML, CSS, JavaScript, Responsive Design           |
+| Task 2 | Calculator            | JavaScript Logic, DOM Manipulation, Event Handling |
+| Task 3 | Job Board             | HTML, CSS, JavaScript, UI Design                   |
 
-This project was developed as **Task 1 (Landing Page)** for the **CODSOFT Web Development Internship**.
+## 💼 Internship
 
----
+These projects were completed as part of my **CODSOFT Web Development Internship**.
+
+The internship helped me apply theoretical web development concepts to practical projects and improve my frontend development, problem-solving, and project-building skills.
+
+## 👨‍💻 Developer
+
+**Harish Raja**
+
+Frontend Developer | React.js | JavaScript | Java
+
+### Connect With Me
+
+**Portfolio:**
+https://harishraja-portfolio.netlify.app/
+
+**LinkedIn:**
+https://linkedin.com/in/harishraja-6b88b6292
+
+**GitHub:**
+https://github.com/harish2128
 
 ## 📄 License
 
-This project is created for educational and internship purposes.
+These projects were created for educational and internship purposes.
+
+---
+
+⭐ Thank you for visiting this repository. Feel free to explore my other projects and connect with me for development opportunities.
